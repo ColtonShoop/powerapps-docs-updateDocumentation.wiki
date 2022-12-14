@@ -61,11 +61,11 @@ Repeat this step for Availability and Color.
   
 ![13](https://user-images.githubusercontent.com/120591398/207667181-9684231d-5c83-4937-ac27-b7c17a8ba349.png)
 
-This is how the application will appear with the details on: 
+### This is how the application will appear with the details on: 
  
 ![14](https://user-images.githubusercontent.com/120591398/207667227-dba997a2-fa71-4e31-8b92-f769e8274cca.png)
 
-Details off:  
+### Details off:  
 
 ![15](https://user-images.githubusercontent.com/120591398/207667248-75c2a44d-5bd4-4426-bb6c-c29a95b1d606.png)
 
@@ -89,7 +89,7 @@ On the Form Settings page, select one of these options, and then select okay.
 You can toggle back and forth between options, as needed. 
 ![18](https://user-images.githubusercontent.com/120591398/207677385-f3528307-5e2e-4d7f-bfec-20794623a62b.png)
 
-##Delete the custom form 
+## Delete the custom form 
 From your list in SharePoint, open the settings page (by selecting the gear icon near the upper-right corner), and then select List Settings.
 
 Under General Settings, select Form Settings.
@@ -97,7 +97,7 @@ Under General Settings, select Form Settings.
 On the Form Settings page, select Use the default SharePoint form, and then select delete custom form. 
 ![19](https://user-images.githubusercontent.com/120591398/207677962-6c5b9e38-0ed8-472d-9e0c-61eac9d140ad.png)
 
-##Q & A
+## Q & A
 Forms vs. apps
 Q: How does a customized form differ from a standalone app that I create from SharePoint or Power Apps?
 
