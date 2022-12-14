@@ -76,3 +76,45 @@ To save and publish, click save at the upper right corner. Then select publish
 
 Confirm that all details function the way you’ve intended them to and then select publish this version
 ![17](https://user-images.githubusercontent.com/120591398/207667345-4eadace2-f8ae-449a-8145-5681788b118d.png)
+
+## Use the Default Form 
+From your list in SharePoint, open the settings page (by selecting the gear icon near the upper-right corner), and then select List Settings.
+
+Under General Settings, select Form Settings.
+
+On the Form Settings page, select one of these options, and then select okay.
+ - Use the default SharePoint form - When a user opens your list and selects New in the command bar, the default form for the list will appear.
+ - Use a custom form created in PowerApps - When a user opens your list and selects new in the command bar, your custom form will appear. (As an alternative, you can publish the form again in PowerApps.)
+
+You can toggle back and forth between options, as needed. 
+![18](https://user-images.githubusercontent.com/120591398/207677385-f3528307-5e2e-4d7f-bfec-20794623a62b.png)
+
+##Delete the custom form 
+From your list in SharePoint, open the settings page (by selecting the gear icon near the upper-right corner), and then select List Settings.
+
+Under General Settings, select Form Settings.
+
+On the Form Settings page, select Use the default SharePoint form, and then select delete custom form. 
+![19](https://user-images.githubusercontent.com/120591398/207677962-6c5b9e38-0ed8-472d-9e0c-61eac9d140ad.png)
+
+##Q & A
+Forms vs. apps
+Q: How does a customized form differ from a standalone app that I create from SharePoint or Power Apps?
+
+A: If you customize the form for a list, the form doesn't appear as an app in Power Apps Studio or Power Apps Mobile. You can open the form only from the list for which you created it.
+
+Q: When should I customize a form to manage data in a list, and when should I create a standalone app?
+
+A: Customize a form if you want your users to manage data without leaving SharePoint (for example, in a desktop browser). Create an app if you want your users to manage data outside of SharePoint (for example, on a mobile device).
+
+Q: Can I customize a form and create an app for the same list?
+
+A: Yes.
+
+Q: Can I customize a list and create an app using the same features?
+
+A: Yes.
+
+Q: Can I customize a form in an environment other than the default environment in my organization?
+
+A: No.
