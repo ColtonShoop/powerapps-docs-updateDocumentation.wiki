@@ -22,6 +22,7 @@ Next, select lists
 ![5](https://user-images.githubusercontent.com/120591398/207666201-4ad11aca-5b92-49b2-a6e1-90bc0531f847.png)
 
 From here, you can create your list
+
 ![6](https://user-images.githubusercontent.com/120591398/207666508-baad0e30-9d9c-4a34-a55f-5fdf0839e7bb.png)
 
 Once you’ve selected blank list, you can name your list and select where to save it to. 
