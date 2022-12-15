@@ -88,6 +88,7 @@ On the Form Settings page, select one of these options, and then select okay.
  - Use a custom form created in PowerApps - When a user opens your list and selects new in the command bar, your custom form will appear. (As an alternative, you can publish the form again in PowerApps.)
 
 You can toggle back and forth between options, as needed. 
+
 ![18](https://user-images.githubusercontent.com/120591398/207677385-f3528307-5e2e-4d7f-bfec-20794623a62b.png)
 
 ## Delete the custom form 
